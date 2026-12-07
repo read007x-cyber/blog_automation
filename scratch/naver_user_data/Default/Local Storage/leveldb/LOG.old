@@ -1,3 +1,3 @@
-2026/08/14-08:58:39.956 bda61e Reusing MANIFEST /Users/jsh/main/scratch/naver_user_data/Default/Local Storage/leveldb/MANIFEST-000001
-2026/08/14-08:58:39.960 bda61e Recovering log #3
-2026/08/14-08:58:39.960 bda61e Reusing old log /Users/jsh/main/scratch/naver_user_data/Default/Local Storage/leveldb/000003.log 
+2026/08/18-15:21:09.388 d29af0 Reusing MANIFEST /Users/jsh/main/scratch/naver_user_data/Default/Local Storage/leveldb/MANIFEST-000001
+2026/08/18-15:21:09.390 d29af0 Recovering log #3
+2026/08/18-15:21:09.390 d29af0 Reusing old log /Users/jsh/main/scratch/naver_user_data/Default/Local Storage/leveldb/000003.log 

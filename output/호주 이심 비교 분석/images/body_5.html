@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  background: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  padding: 60px;
+  color: #e6edf3;
+}
+h2 {
+  font-size: 32px;
+  color: #58a6ff;
+  margin-bottom: 50px;
+  font-weight: 700;
+  text-align: center;
+}
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding-left: 60px;
+}
+.step-line {
+  position: absolute;
+  left: 27px;
+  top: 36px;
+  bottom: 36px;
+  width: 2px;
+  background: linear-gradient(180deg, #58a6ff, #3fb950, #d2a8ff);
+}
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  position: relative;
+  margin-bottom: 32px;
+}
+.step:last-child { margin-bottom: 0; }
+.step-number {
+  position: absolute;
+  left: -60px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  z-index: 1;
+}
+.step:nth-child(1) .step-number { background: linear-gradient(135deg, #1f6feb, #388bfd); color: #fff; }
+.step:nth-child(2) .step-number { background: linear-gradient(135deg, #238636, #2ea043); color: #fff; }
+.step:nth-child(3) .step-number { background: linear-gradient(135deg, #8957e5, #a371f7); color: #fff; }
+.step-content {
+  flex: 1;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 14px;
+  padding: 24px 28px;
+}
+.step-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #e6edf3;
+}
+.step-desc {
+  font-size: 14px;
+  color: #8b949e;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+.step-detail {
+  display: flex;
+  gap: 16px;
+}
+.detail-box {
+  flex: 1;
+  padding: 14px 16px;
+  background: #161b22;
+  border-radius: 10px;
+  border: 1px solid #21262d;
+}
+.detail-label {
+  font-size: 11px;
+  color: #484f58;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.detail-value {
+  font-size: 13px;
+  color: #c9d1d9;
+  line-height: 1.5;
+}
+.warning-box {
+  margin-top: 32px;
+  padding: 20px 24px;
+  background: rgba(248, 81, 73, 0.06);
+  border: 1px solid rgba(248, 81, 73, 0.2);
+  border-radius: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.warning-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+.warning-text {
+  font-size: 14px;
+  color: #f85149;
+  line-height: 1.6;
+  font-weight: 600;
+}
+</style>
+</head>
+<body>
+  <h2>이심 설치 3단계 가이드</h2>
+  <div class="steps">
+    <div class="step-line"></div>
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <div class="step-title">출국 전 | 이심 구매 및 설치</div>
+        <div class="step-desc">Wi-Fi 환경에서 이심 앱(Airalo, Nomad 등)을 통해 요금제를 구매하고 QR 코드를 수령합니다.</div>
+        <div class="step-detail">
+          <div class="detail-box">
+            <div class="detail-label">아이폰</div>
+            <div class="detail-value">설정 → 셀루러<br>→ eSIM 추가<br>→ QR 코드 스캔</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">갤럭시</div>
+            <div class="detail-value">설정 → 연결<br>→ SIM 관리자<br>→ eSIM 추가</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">호환성 확인</div>
+            <div class="detail-value">전화앱에서<br>*#06# 입력<br>→ EID 확인</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <div class="step-title">호주 도착 | 데이터 활성화</div>
+        <div class="step-desc">공항에 도착하면 이심 회선의 데이터 로밍을 켭니다. 즉시 현지 네트워크에 연결됩니다.</div>
+        <div class="step-detail">
+          <div class="detail-box">
+            <div class="detail-label">활성화</div>
+            <div class="detail-value">이심 회선의<br>데이터 로밍 ON</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">한국 유심</div>
+            <div class="detail-value">데이터 로밍<br>반드시 OFF</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <div class="step-title">여행 중 | 데이터 관리</div>
+        <div class="step-desc">앱에서 잔여 데이터를 확인하고, 부족 시 즉시 충전합니다. 한국 번호는 그대로 유지됩니다.</div>
+        <div class="step-detail">
+          <div class="detail-box">
+            <div class="detail-label">데이터 확인</div>
+            <div class="detail-value">이심 앱에서<br>잔여량 실시간 확인</div>
+          </div>
+          <div class="detail-box">
+            <div class="detail-label">번호 유지</div>
+            <div class="detail-value">한국 번호로<br>문자 인증 가능</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="warning-box">
+    <div class="warning-icon">⚠️</div>
+    <div class="warning-text">한국 유심의 데이터 로밍을 끄지 않으면 요금 폭탄이 발생할 수 있습니다. 반드시 확인하세요!</div>
+  </div>
+</body>
+</html>

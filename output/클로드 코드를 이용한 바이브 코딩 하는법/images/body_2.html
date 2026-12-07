@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; background: linear-gradient(180deg, #0d1117, #161b22); font-family: 'Apple SD Gothic Neo', sans-serif; padding: 60px; color: #e6edf3; }
+h2 { font-size: 32px; color: #a855f7; margin-bottom: 40px; font-weight: 700; text-align: center; }
+.table-wrap { border-radius: 16px; overflow: hidden; border: 1px solid #30363d; background: #0d1117; }
+table { width: 100%; border-collapse: collapse; }
+th { background: linear-gradient(135deg, #1a1a2e, #16213e); color: #a855f7; font-size: 17px; padding: 18px 14px; text-align: center; font-weight: 700; border-bottom: 2px solid #30363d; }
+th:first-child { text-align: left; padding-left: 24px; }
+td { padding: 16px 14px; font-size: 15px; border-bottom: 1px solid #21262d; text-align: center; color: #c9d1d9; line-height: 1.5; }
+td:first-child { text-align: left; padding-left: 24px; font-weight: 600; color: #e6edf3; }
+tr:last-child td { border-bottom: none; }
+.best { color: #3fb950; font-weight: 700; }
+.good { color: #58a6ff; }
+.warn { color: #d29922; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+.badge-p { background: rgba(168,85,247,0.12); color: #a855f7; border: 1px solid rgba(168,85,247,0.25); }
+.badge-b { background: rgba(88,166,255,0.12); color: #58a6ff; border: 1px solid rgba(88,166,255,0.25); }
+.badge-g { background: rgba(63,185,80,0.12); color: #3fb950; border: 1px solid rgba(63,185,80,0.25); }
+.footer { text-align: center; color: #484f58; font-size: 13px; margin-top: 20px; font-style: italic; }
+</style></head>
+<body>
+  <h2>클로드 코드 vs 다른 AI 코딩 도구 비교</h2>
+  <div class="table-wrap"><table>
+    <tr><th>구분</th><th>Claude Code</th><th>Cursor</th><th>GitHub Copilot</th><th>Gemini CLI</th></tr>
+    <tr><td>작동 방식</td><td class="best">터미널 에이전트<br><span class="badge badge-p">자율 실행</span></td><td>IDE 내장<br><span class="badge badge-b">코드 편집</span></td><td>IDE 플러그인<br><span class="badge badge-b">자동 완성</span></td><td>터미널 CLI<br><span class="badge badge-g">대화형</span></td></tr>
+    <tr><td>핵심 강점</td><td class="best">파이프라인 자동화</td><td>시각적 코드 편집</td><td>코드 자동 완성</td><td>Google 생태계</td></tr>
+    <tr><td>에이전트 기능</td><td class="best">매우 강력</td><td class="good">보통</td><td class="warn">제한적</td><td class="good">보통</td></tr>
+    <tr><td>대규모 코드베이스</td><td class="best">100K+ 토큰</td><td class="good">양호</td><td class="warn">파일 단위</td><td class="good">양호</td></tr>
+    <tr><td>IDE 독립성</td><td class="best">완전 독립</td><td class="warn">VSCode 종속</td><td class="warn">IDE 종속</td><td class="best">완전 독립</td></tr>
+    <tr><td>Git 자동 연동</td><td class="best">커밋/PR 자동</td><td class="good">부분 지원</td><td class="good">부분 지원</td><td class="good">부분 지원</td></tr>
+    <tr><td>추천 대상</td><td>바이브 코딩 · 자동화</td><td>시각적 편집 선호자</td><td>기존 개발자</td><td>Google 서비스 사용자</td></tr>
+  </table></div>
+  <p class="footer">2026년 9월 기준 | 실무에서는 Claude Code + Cursor 하이브리드 방식이 선호됩니다</p>
+</body></html>

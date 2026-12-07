@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  background: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  padding: 60px;
+  color: #e6edf3;
+}
+h2 {
+  font-size: 32px;
+  color: #58a6ff;
+  margin-bottom: 50px;
+  font-weight: 700;
+  text-align: center;
+}
+.diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: center;
+}
+.carrier-row {
+  display: flex;
+  width: 100%;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.carrier-card {
+  flex: 1;
+  max-width: 300px;
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  position: relative;
+  border: 1px solid #30363d;
+}
+.carrier-card.telstra {
+  background: linear-gradient(135deg, #0f3460, #1a1a4e);
+  border-color: #3fb950;
+}
+.carrier-card.optus {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border-color: #58a6ff;
+}
+.carrier-card.vodafone {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border-color: #d29922;
+}
+.carrier-name {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.telstra .carrier-name { color: #3fb950; }
+.optus .carrier-name { color: #58a6ff; }
+.vodafone .carrier-name { color: #d29922; }
+.carrier-rank {
+  font-size: 14px;
+  color: #484f58;
+  margin-bottom: 20px;
+}
+.coverage-bar {
+  width: 100%;
+  height: 12px;
+  background: #21262d;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.coverage-fill {
+  height: 100%;
+  border-radius: 6px;
+}
+.telstra .coverage-fill {
+  width: 98%;
+  background: linear-gradient(90deg, #3fb950, #2ea043);
+}
+.optus .coverage-fill {
+  width: 65%;
+  background: linear-gradient(90deg, #58a6ff, #388bfd);
+}
+.vodafone .coverage-fill {
+  width: 55%;
+  background: linear-gradient(90deg, #d29922, #c69026);
+}
+.coverage-label {
+  font-size: 13px;
+  color: #8b949e;
+  margin-bottom: 20px;
+}
+.features {
+  text-align: left;
+  font-size: 14px;
+  color: #c9d1d9;
+  line-height: 1.8;
+}
+.features span {
+  display: block;
+}
+.check { color: #3fb950; }
+.cross { color: #f85149; }
+.separator {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 32px 0;
+  gap: 16px;
+}
+.separator-line {
+  flex: 1;
+  height: 1px;
+  background: #30363d;
+}
+.separator-text {
+  color: #484f58;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.conclusion-box {
+  width: 100%;
+  background: linear-gradient(135deg, rgba(63, 185, 80, 0.08), rgba(88, 166, 255, 0.08));
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  padding: 28px 36px;
+  text-align: center;
+}
+.conclusion-title {
+  font-size: 18px;
+  color: #58a6ff;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.conclusion-text {
+  font-size: 15px;
+  color: #c9d1d9;
+  line-height: 1.7;
+}
+.conclusion-text strong {
+  color: #3fb950;
+}
+</style>
+</head>
+<body>
+  <h2>호주 통신사 3사 커버리지 비교</h2>
+  <div class="diagram">
+    <div class="carrier-row">
+      <div class="carrier-card telstra">
+        <div class="carrier-name">Telstra</div>
+        <div class="carrier-rank">호주 1위 통신사</div>
+        <div class="coverage-bar"><div class="coverage-fill"></div></div>
+        <div class="coverage-label">전국 커버리지 약 98%</div>
+        <div class="features">
+          <span><span class="check">✓</span> 대도시 완벽 커버</span>
+          <span><span class="check">✓</span> 아웃백/오지 최강</span>
+          <span><span class="check">✓</span> 국립공원/고속도로</span>
+          <span><span class="cross">✗</span> 요금 다소 높음</span>
+        </div>
+      </div>
+      <div class="carrier-card optus">
+        <div class="carrier-name">Optus</div>
+        <div class="carrier-rank">호주 2위 통신사</div>
+        <div class="coverage-bar"><div class="coverage-fill"></div></div>
+        <div class="coverage-label">도시 중심 커버리지</div>
+        <div class="features">
+          <span><span class="check">✓</span> 대도시 빠르고 안정</span>
+          <span><span class="check">✓</span> 가격 경쟁력</span>
+          <span><span class="cross">✗</span> 외곽 커버리지 급감</span>
+          <span><span class="cross">✗</span> 오지 신호 없음</span>
+        </div>
+      </div>
+      <div class="carrier-card vodafone">
+        <div class="carrier-name">Vodafone</div>
+        <div class="carrier-rank">호주 3위 통신사</div>
+        <div class="coverage-bar"><div class="coverage-fill"></div></div>
+        <div class="coverage-label">도시 특화 커버리지</div>
+        <div class="features">
+          <span><span class="check">✓</span> 대도시 최적화</span>
+          <span><span class="check">✓</span> 최저 요금</span>
+          <span><span class="cross">✗</span> 시골 신뢰도 낮음</span>
+          <span><span class="cross">✗</span> 아웃백 불가</span>
+        </div>
+      </div>
+    </div>
+    <div class="separator">
+      <div class="separator-line"></div>
+      <div class="separator-text">핵심 요약</div>
+      <div class="separator-line"></div>
+    </div>
+    <div class="conclusion-box">
+      <div class="conclusion-title">통신망 선택 기준</div>
+      <div class="conclusion-text">
+        도시 위주 여행 → Optus/Vodafone 충분 |
+        로드트립·아웃백 포함 → <strong>Telstra 필수</strong>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

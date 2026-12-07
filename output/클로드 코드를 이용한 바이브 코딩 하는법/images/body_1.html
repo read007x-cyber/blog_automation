@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; background: linear-gradient(180deg, #0d1117, #161b22); font-family: 'Apple SD Gothic Neo', sans-serif; padding: 60px; color: #e6edf3; }
+h2 { font-size: 32px; color: #a855f7; margin-bottom: 50px; font-weight: 700; text-align: center; }
+.cards { display: flex; gap: 20px; justify-content: center; margin-bottom: 40px; }
+.card { flex: 1; border-radius: 16px; padding: 28px 24px; border: 1px solid #30363d; background: #0d1117; text-align: center; }
+.card-icon { font-size: 44px; margin-bottom: 12px; }
+.card-title { font-size: 22px; font-weight: 800; margin-bottom: 8px; color: #e6edf3; }
+.card-tag { font-size: 13px; color: #8b949e; margin-bottom: 16px; }
+.card-desc { font-size: 14px; color: #c9d1d9; line-height: 1.7; text-align: left; }
+.vs-badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; margin-top: 8px; }
+.trad .card-title { color: #f85149; }
+.trad .vs-badge { background: rgba(248,81,73,0.12); color: #f85149; border: 1px solid rgba(248,81,73,0.25); }
+.vibe .card-title { color: #a855f7; }
+.vibe .vs-badge { background: rgba(168,85,247,0.12); color: #a855f7; border: 1px solid rgba(168,85,247,0.25); }
+.arrow-row { display: flex; justify-content: center; align-items: center; margin: 24px 0; gap: 16px; }
+.arrow { font-size: 36px; color: #484f58; }
+.quote-box { text-align: center; padding: 24px 36px; background: linear-gradient(135deg, rgba(168,85,247,0.06), rgba(99,102,241,0.06)); border: 1px solid #30363d; border-radius: 16px; }
+.quote-text { font-size: 18px; color: #a855f7; font-weight: 700; font-style: italic; }
+.quote-author { font-size: 13px; color: #484f58; margin-top: 10px; }
+</style></head>
+<body>
+  <h2>바이브 코딩 핵심 개념 요약</h2>
+  <div class="cards">
+    <div class="card trad">
+      <div class="card-icon">⌨️</div>
+      <div class="card-title">전통적 코딩</div>
+      <div class="card-tag">개발자 = 생산자</div>
+      <div class="card-desc">
+        프로그래밍 언어 문법을 직접 타이핑<br><br>
+        알고리즘을 직접 설계하고 구현<br><br>
+        병목 = 코드 타이핑 속도<br><br>
+        디버깅도 개발자가 직접 수행
+      </div>
+      <div class="vs-badge">코드 중심</div>
+    </div>
+    <div class="card vibe">
+      <div class="card-icon">🎵</div>
+      <div class="card-title">바이브 코딩</div>
+      <div class="card-tag">개발자 = 지휘자</div>
+      <div class="card-desc">
+        자연어로 AI에게 의도를 설명<br><br>
+        AI가 코드를 작성, 인간이 검토<br><br>
+        병목 = 생각 및 의도 전달<br><br>
+        오류도 AI에게 메시지로 전달
+      </div>
+      <div class="vs-badge">아이디어 중심</div>
+    </div>
+  </div>
+  <div class="quote-box">
+    <div class="quote-text">"코드가 존재한다는 사실조차 잊어버리고, 결과물에 집중하라"</div>
+    <div class="quote-author">— 안드레이 카르파시 (Andrej Karpathy), 2025</div>
+  </div>
+</body></html>

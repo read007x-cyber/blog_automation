@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  background: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  padding: 60px;
+  color: #e6edf3;
+}
+h2 {
+  font-size: 32px;
+  color: #58a6ff;
+  margin-bottom: 50px;
+  font-weight: 700;
+  text-align: center;
+}
+.guide-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.guide-card {
+  border-radius: 16px;
+  padding: 32px 28px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  position: relative;
+  overflow: hidden;
+}
+.guide-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+.guide-card.city::before { background: linear-gradient(90deg, #58a6ff, #388bfd); }
+.guide-card.long::before { background: linear-gradient(90deg, #3fb950, #2ea043); }
+.guide-card.outback::before { background: linear-gradient(90deg, #d2a8ff, #a371f7); }
+.guide-card.beginner::before { background: linear-gradient(90deg, #d29922, #c69026); }
+.card-emoji {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+.card-type {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.city .card-type { color: #58a6ff; }
+.long .card-type { color: #3fb950; }
+.outback .card-type { color: #d2a8ff; }
+.beginner .card-type { color: #d29922; }
+.card-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #e6edf3;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.card-desc {
+  font-size: 14px;
+  color: #8b949e;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.recommendation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #161b22;
+  border-radius: 10px;
+  border: 1px solid #21262d;
+}
+.rec-label {
+  font-size: 12px;
+  color: #484f58;
+  white-space: nowrap;
+}
+.rec-value {
+  font-size: 15px;
+  font-weight: 700;
+}
+.city .rec-value { color: #58a6ff; }
+.long .rec-value { color: #3fb950; }
+.outback .rec-value { color: #d2a8ff; }
+.beginner .rec-value { color: #d29922; }
+.rec-price {
+  margin-left: auto;
+  font-size: 13px;
+  color: #8b949e;
+}
+</style>
+</head>
+<body>
+  <h2>여행 유형별 이심 추천 가이드</h2>
+  <div class="guide-grid">
+    <div class="guide-card city">
+      <div class="card-emoji">🏙️</div>
+      <div class="card-type">도시 단기 여행</div>
+      <div class="card-title">시드니 · 멜버른<br>5~7일 여행</div>
+      <div class="card-desc">대도시 위주라면 Optus 망만으로 충분합니다. 지도, 메신저, SNS 중심 사용에 3~5GB면 넉넉합니다.</div>
+      <div class="recommendation">
+        <div>
+          <div class="rec-label">추천 업체</div>
+          <div class="rec-value">Airalo · Saily</div>
+        </div>
+        <div class="rec-price">~$9~15 USD</div>
+      </div>
+    </div>
+    <div class="guide-card long">
+      <div class="card-emoji">🏠</div>
+      <div class="card-type">장기 체류</div>
+      <div class="card-title">2주 이상 체류<br>영상 · 원격 근무</div>
+      <div class="card-desc">데이터 무제한이 경제적입니다. 다만 공정 사용 정책(일 2~5GB 초과 시 감속)을 사전에 인지하세요.</div>
+      <div class="recommendation">
+        <div>
+          <div class="rec-label">추천 업체</div>
+          <div class="rec-value">Holafly</div>
+        </div>
+        <div class="rec-price">무제한 일별</div>
+      </div>
+    </div>
+    <div class="guide-card outback">
+      <div class="card-emoji">🏜️</div>
+      <div class="card-type">아웃백 · 로드트립</div>
+      <div class="card-title">울루루 · 그레이트<br>오션 로드 드라이브</div>
+      <div class="card-desc">도시 외곽에서는 Telstra 망이 필수입니다. Optus/Vodafone 망은 신호가 끊기는 구간이 빈번합니다.</div>
+      <div class="recommendation">
+        <div>
+          <div class="rec-label">추천 업체</div>
+          <div class="rec-value">Nomad · Sim Local</div>
+        </div>
+        <div class="rec-price">Telstra 필수</div>
+      </div>
+    </div>
+    <div class="guide-card beginner">
+      <div class="card-emoji">👨‍👩‍👧‍👦</div>
+      <div class="card-type">이심 초보 · 가족 여행</div>
+      <div class="card-title">부모님 동반<br>한국어 지원 필수</div>
+      <div class="card-desc">한국어 고객센터가 있는 국내 업체가 안심입니다. 상세 설치 가이드와 즉각적인 지원이 가능합니다.</div>
+      <div class="recommendation">
+        <div>
+          <div class="rec-label">추천 업체</div>
+          <div class="rec-value">로밍도깨비 · 유심사</div>
+        </div>
+        <div class="rec-price">한국어 CS</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

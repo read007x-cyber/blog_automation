@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; background: linear-gradient(180deg, #0d1117, #161b22); font-family: 'Apple SD Gothic Neo', sans-serif; padding: 60px; color: #e6edf3; }
+h2 { font-size: 32px; color: #a855f7; margin-bottom: 50px; font-weight: 700; text-align: center; }
+.steps { display: flex; flex-direction: column; gap: 0; position: relative; padding-left: 60px; }
+.step-line { position: absolute; left: 27px; top: 36px; bottom: 36px; width: 2px; background: linear-gradient(180deg, #a855f7, #6366f1, #3fb950); }
+.step { display: flex; align-items: flex-start; gap: 24px; position: relative; margin-bottom: 28px; }
+.step:last-child { margin-bottom: 0; }
+.step-num { position: absolute; left: -60px; width: 54px; height: 54px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; color: #fff; z-index: 1; }
+.step:nth-child(1) .step-num { background: linear-gradient(135deg, #8b5cf6, #a855f7); }
+.step:nth-child(2) .step-num { background: linear-gradient(135deg, #6366f1, #818cf8); }
+.step:nth-child(3) .step-num { background: linear-gradient(135deg, #3b82f6, #60a5fa); }
+.step:nth-child(4) .step-num { background: linear-gradient(135deg, #14b8a6, #2dd4bf); }
+.step:nth-child(5) .step-num { background: linear-gradient(135deg, #22c55e, #4ade80); }
+.step-content { flex: 1; background: #0d1117; border: 1px solid #30363d; border-radius: 14px; padding: 22px 24px; }
+.step-title { font-size: 18px; font-weight: 700; margin-bottom: 8px; color: #e6edf3; }
+.step-desc { font-size: 14px; color: #8b949e; line-height: 1.7; margin-bottom: 12px; }
+.step-code { font-family: 'SF Mono', monospace; font-size: 13px; background: #161b22; border: 1px solid #21262d; border-radius: 8px; padding: 10px 14px; color: #c9d1d9; }
+.step-code .cmd { color: #a855f7; }
+.step-code .str { color: #3fb950; }
+.step-code .cmt { color: #484f58; }
+</style></head>
+<body>
+  <h2>클로드 코드 설치 및 초기 설정 3단계</h2>
+  <div class="steps">
+    <div class="step-line"></div>
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">Node.js 설치 확인 및 클로드 코드 설치</div>
+        <div class="step-desc">Node.js 18버전 이상이 필요합니다. 설치 후 터미널에 한 줄만 입력하세요.</div>
+        <div class="step-code"><span class="cmd">$</span> npm install -g @anthropic-ai/claude-code<br><span class="cmt"># 전역 설치로 어디서든 claude 명령어 사용 가능</span></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">프로젝트 폴더 생성 및 첫 실행</div>
+        <div class="step-desc">작업할 폴더를 만들고 claude를 실행합니다. 최초 실행 시 브라우저 인증이 진행됩니다.</div>
+        <div class="step-code"><span class="cmd">$</span> mkdir my-first-app<br><span class="cmd">$</span> cd my-first-app<br><span class="cmd">$</span> claude<br><span class="cmt"># 브라우저가 열리며 Anthropic 로그인 진행</span></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">CLAUDE.md 설정 (핵심!)</div>
+        <div class="step-desc">프로젝트 규칙과 스타일을 정의하는 설정 파일입니다. /init으로 자동 생성하세요.</div>
+        <div class="step-code"><span class="cmd">&gt;</span> /init<br><span class="cmt"># CLAUDE.md 자동 생성</span><br><span class="cmt"># 프로젝트 목적, 기술 스택, 코딩 규칙을 명시</span><br><span class="cmt"># → 클로드가 일관성 있는 코드를 작성합니다</span></div>
+      </div>
+    </div>
+  </div>
+</body></html>

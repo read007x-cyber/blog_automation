@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  background: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  padding: 60px;
+  color: #e6edf3;
+}
+h2 {
+  font-size: 32px;
+  color: #58a6ff;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1px;
+}
+.table-container {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #30363d;
+  background: #0d1117;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #58a6ff;
+  font-size: 18px;
+  padding: 20px 16px;
+  text-align: center;
+  font-weight: 700;
+  border-bottom: 2px solid #30363d;
+}
+th:first-child {
+  text-align: left;
+  padding-left: 28px;
+}
+td {
+  padding: 18px 16px;
+  font-size: 16px;
+  border-bottom: 1px solid #21262d;
+  text-align: center;
+  color: #c9d1d9;
+  line-height: 1.5;
+}
+td:first-child {
+  text-align: left;
+  padding-left: 28px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+tr:last-child td {
+  border-bottom: none;
+}
+tr:hover {
+  background: #161b2266;
+}
+.highlight {
+  color: #3fb950;
+  font-weight: 700;
+}
+.warning {
+  color: #d29922;
+}
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-best {
+  background: rgba(63, 185, 80, 0.15);
+  color: #3fb950;
+  border: 1px solid rgba(63, 185, 80, 0.3);
+}
+.badge-good {
+  background: rgba(88, 166, 255, 0.15);
+  color: #58a6ff;
+  border: 1px solid rgba(88, 166, 255, 0.3);
+}
+.badge-warn {
+  background: rgba(210, 153, 34, 0.15);
+  color: #d29922;
+  border: 1px solid rgba(210, 153, 34, 0.3);
+}
+.footer-note {
+  text-align: center;
+  color: #484f58;
+  font-size: 13px;
+  margin-top: 24px;
+  font-style: italic;
+}
+</style>
+</head>
+<body>
+  <h2>호주 이심 업체 5곳 핵심 비교</h2>
+  <div class="table-container">
+    <table>
+      <tr>
+        <th>구분</th>
+        <th>Airalo</th>
+        <th>Holafly</th>
+        <th>Nomad</th>
+        <th>로밍도깨비</th>
+        <th>유심사</th>
+      </tr>
+      <tr>
+        <td>최대 강점</td>
+        <td>앱 편의성<br><span class="badge badge-good">글로벌 1위</span></td>
+        <td>무제한 데이터<br><span class="badge badge-best">무제한</span></td>
+        <td>가성비<br><span class="badge badge-best">균형 최적</span></td>
+        <td>한국어 CS<br><span class="badge badge-good">24시간</span></td>
+        <td>설치 가이드<br><span class="badge badge-good">초보 적합</span></td>
+      </tr>
+      <tr>
+        <td>통신망</td>
+        <td>Optus</td>
+        <td>로밍 방식</td>
+        <td class="highlight">Telstra + Optus</td>
+        <td>현지망 연동</td>
+        <td>현지망 연동</td>
+      </tr>
+      <tr>
+        <td>시작 가격</td>
+        <td>~$4.50/1GB</td>
+        <td>무제한 일별</td>
+        <td>~$4.00/1GB</td>
+        <td>업체별 상이</td>
+        <td>업체별 상이</td>
+      </tr>
+      <tr>
+        <td>핫스팟</td>
+        <td>지원</td>
+        <td class="warning">제한적</td>
+        <td class="highlight">자유</td>
+        <td>상품별 상이</td>
+        <td>상품별 상이</td>
+      </tr>
+      <tr>
+        <td>데이터 충전</td>
+        <td class="highlight">앱 즉시 충전</td>
+        <td>불필요(무제한)</td>
+        <td>앱 충전</td>
+        <td>재구매 필요</td>
+        <td>재구매 필요</td>
+      </tr>
+      <tr>
+        <td>고객 지원</td>
+        <td>영어</td>
+        <td>영어(24시간)</td>
+        <td class="warning">AI 기반</td>
+        <td class="highlight">한국어 24시간</td>
+        <td class="highlight">한국어</td>
+      </tr>
+      <tr>
+        <td>추천 대상</td>
+        <td>도시 단기 여행</td>
+        <td>데이터 헤비 유저</td>
+        <td>아웃백 포함 여행</td>
+        <td>부모님 동반</td>
+        <td>이심 초보자</td>
+      </tr>
+    </table>
+  </div>
+  <p class="footer-note">2026년 8월 기준 | 가격은 실시간 변동 가능</p>
+</body>
+</html>

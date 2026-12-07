@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  background: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  padding: 60px;
+  color: #e6edf3;
+}
+h2 {
+  font-size: 32px;
+  color: #58a6ff;
+  margin-bottom: 50px;
+  font-weight: 700;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+.card {
+  flex: 1;
+  max-width: 310px;
+  border-radius: 16px;
+  padding: 32px 24px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  display: flex;
+  flex-direction: column;
+}
+.card-header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #21262d;
+}
+.card-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+.card-name {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+.card.airalo .card-name { color: #58a6ff; }
+.card.holafly .card-name { color: #3fb950; }
+.card.nomad .card-name { color: #d2a8ff; }
+.card-tag {
+  font-size: 13px;
+  color: #8b949e;
+}
+.section-title {
+  font-size: 13px;
+  color: #58a6ff;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.pros, .cons {
+  margin-bottom: 20px;
+}
+.item {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 6px;
+  color: #c9d1d9;
+}
+.item .icon-pro { color: #3fb950; flex-shrink: 0; }
+.item .icon-con { color: #f85149; flex-shrink: 0; }
+.verdict {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #21262d;
+  text-align: center;
+}
+.verdict-label {
+  font-size: 12px;
+  color: #484f58;
+  margin-bottom: 8px;
+}
+.verdict-text {
+  font-size: 15px;
+  font-weight: 700;
+}
+.card.airalo .verdict-text { color: #58a6ff; }
+.card.holafly .verdict-text { color: #3fb950; }
+.card.nomad .verdict-text { color: #d2a8ff; }
+</style>
+</head>
+<body>
+  <h2>Airalo vs Holafly vs Nomad 장단점 비교</h2>
+  <div class="cards">
+    <div class="card airalo">
+      <div class="card-header">
+        <div class="card-icon">🌐</div>
+        <div class="card-name">Airalo</div>
+        <div class="card-tag">글로벌 1위 이심 마켓</div>
+      </div>
+      <div class="pros">
+        <div class="section-title">장점</div>
+        <div class="item"><span class="icon-pro">✓</span> 직관적 앱 인터페이스</div>
+        <div class="item"><span class="icon-pro">✓</span> 앱 내 즉시 데이터 충전</div>
+        <div class="item"><span class="icon-pro">✓</span> 1GB $4.50부터 저렴</div>
+        <div class="item"><span class="icon-pro">✓</span> 전 세계 200개국 지원</div>
+      </div>
+      <div class="cons">
+        <div class="section-title">단점</div>
+        <div class="item"><span class="icon-con">✗</span> 무제한 요금제 없음</div>
+        <div class="item"><span class="icon-con">✗</span> 주로 Optus 망만 사용</div>
+        <div class="item"><span class="icon-con">✗</span> 외곽 신호 불안정</div>
+      </div>
+      <div class="verdict">
+        <div class="verdict-label">추천 대상</div>
+        <div class="verdict-text">도시 중심 단기 여행</div>
+      </div>
+    </div>
+    <div class="card holafly">
+      <div class="card-header">
+        <div class="card-icon">♾️</div>
+        <div class="card-name">Holafly</div>
+        <div class="card-tag">무제한 데이터 특화</div>
+      </div>
+      <div class="pros">
+        <div class="section-title">장점</div>
+        <div class="item"><span class="icon-pro">✓</span> 데이터 무제한</div>
+        <div class="item"><span class="icon-pro">✓</span> 잔량 걱정 불필요</div>
+        <div class="item"><span class="icon-pro">✓</span> 24시간 고객 지원</div>
+        <div class="item"><span class="icon-pro">✓</span> 장기 여행에 경제적</div>
+      </div>
+      <div class="cons">
+        <div class="section-title">단점</div>
+        <div class="item"><span class="icon-con">✗</span> 일 2~5GB 초과 시 감속</div>
+        <div class="item"><span class="icon-con">✗</span> 핫스팟 제한/추가 비용</div>
+        <div class="item"><span class="icon-con">✗</span> 실질적 무제한 아님</div>
+      </div>
+      <div class="verdict">
+        <div class="verdict-label">추천 대상</div>
+        <div class="verdict-text">장기 체류 헤비 유저</div>
+      </div>
+    </div>
+    <div class="card nomad">
+      <div class="card-header">
+        <div class="card-icon">🗺️</div>
+        <div class="card-name">Nomad</div>
+        <div class="card-tag">가성비 + 넓은 커버리지</div>
+      </div>
+      <div class="pros">
+        <div class="section-title">장점</div>
+        <div class="item"><span class="icon-pro">✓</span> 1GB $4.00 최저가 수준</div>
+        <div class="item"><span class="icon-pro">✓</span> Telstra + Optus 망</div>
+        <div class="item"><span class="icon-pro">✓</span> 핫스팟 자유 사용</div>
+        <div class="item"><span class="icon-pro">✓</span> 외곽에서도 안정적</div>
+      </div>
+      <div class="cons">
+        <div class="section-title">단점</div>
+        <div class="item"><span class="icon-con">✗</span> AI 기반 고객 지원</div>
+        <div class="item"><span class="icon-con">✗</span> 복잡한 문제 해결 불편</div>
+        <div class="item"><span class="icon-con">✗</span> 인지도 상대적 낮음</div>
+      </div>
+      <div class="verdict">
+        <div class="verdict-label">추천 대상</div>
+        <div class="verdict-text">아웃백 포함 가성비 여행</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
